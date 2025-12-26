@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Digital by Sandhya | Professional Digital Marketing</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="icon" href="logoo.png" type="image/png">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Inter",Arial,sans-serif}
+body{color:#fff;background:transparent;line-height:1.6;scroll-behavior:smooth}
+
+/* Background Video */
+.video-bg{position:fixed;inset:0;z-index:-2;overflow:hidden}
+.video-bg video{width:100%;height:100%;object-fit:cover;filter:brightness(.3)}
+.overlay{position:fixed;inset:0;background:rgba(65,105,225,.2);z-index:-1}
+
+/* Navigation */
+nav{position:fixed;top:0;width:100%;background:rgba(65,105,225,.4);z-index:1000;padding:10px 0}
+nav ul{list-style:none;display:flex;justify-content:center;margin:0;padding:0}
+nav li{margin:0 20px}
+nav a{color:#fff;text-decoration:none;font-weight:600;transition:.3s}
+nav a:hover{color:#4169E1}
+
+/* Container */
+.container{max-width:1200px;margin:auto;padding:80px 20px}
+
+/* Header */
+header{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+@media(max-width:900px){header{grid-template-columns:1fr}}
+.badge{background:#4169E1;color:#fff;padding:8px 20px;border-radius:25px;font-weight:600}
+h1{font-size:48px;margin:20px 0}
+p.lead{font-size:18px;color:#ddd;margin-bottom:30px}
+
+/* Buttons */
+.btn{display:inline-block;padding:14px 28px;border-radius:8px;font-weight:600;text-decoration:none;
+margin-right:15px;transition:.3s}
+.btn.primary{background:#4169E1;color:#fff}
+.btn.secondary{background:transparent;color:#fff;border:2px solid #4169E1}
+.btn:hover{transform:translateY(-2px)}
+
+/* Sections */
+section{margin-top:100px}
+h2{font-size:34px;margin-bottom:20px;color:#4169E1}
+
+/* Services Grid */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:rgba(65,105,225,.05);padding:30px;border-radius:16px;transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card i{font-size:36px;color:#4169E1;margin-bottom:15px}
+.card h3{margin-bottom:10px;color:#fff}
+.card p{color:#ddd;font-size:15px}
+
+/* Why Choose Us */
+.why{text-align:left;color:#ddd;font-size:18px;max-width:700px;line-height:1.6}
+
+/* Testimonials */
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.testimonial{background:rgba(65,105,225,.05);padding:20px;border-radius:16px;text-align:center}
+.testimonial p:first-child{font-style:italic;margin-bottom:10px}
+.testimonial p:last-child{font-weight:600;color:#4169E1}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.gallery img{width:100%;border-radius:18px}
+
+/* Contact */
+.contact{background:rgba(65,105,225,.8);color:#fff;padding:30px;border-radius:18px;max-width:500px}
+.contact p{font-size:18px;margin-bottom:8px}
+
+/* Footer */
+footer{text-align:center;padding:40px;background:#000;color:#aaa;margin-top:100px}
+
+/* WhatsApp */
+.whatsapp{position:fixed;right:20px;bottom:20px;
+width:60px;height:60px;background:#25d366;border-radius:50%;
+display:flex;align-items:center;justify-content:center;
+font-size:30px;color:#fff;text-decoration:none;z-index:999}
+
+@media (max-width: 768px) {
+    .container { padding: 40px 20px; }
+    h1 { font-size: 36px; }
+    h2 { font-size: 28px; }
+    p.lead { font-size: 16px; }
+    .btn { display: block; width: fit-content; padding: 12px 24px; font-size: 14px; margin-bottom: 10px; }
+    .services { grid-template-columns: 1fr; }
+    .gallery { grid-template-columns: 1fr; }
+    .contact { max-width: 100%; }
+    .whatsapp { width: 50px; height: 50px; font-size: 24px; }
+    nav ul { flex-direction: column; }
+    nav li { margin: 5px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="video-bg">
+<video autoplay muted loop playsinline>
+<source src="logovideo.mp4" type="video/mp4">
+</video>
+</div>
+<div class="overlay"></div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#testimonials">Testimonials</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<header id="home">
+<div>
+<div class="badge">DIGITAL_BY_SANDHYA • ADVANCED DIGITAL MARKETING CERTIFIED</div>
+<h1>Strategic Digital Marketing Built to Drive Growth</h1>
+<p class="lead">We craft performance-focused marketing strategies that increase visibility, conversion, and revenue across every channel — aligned with measurable goals and real results.</p>
+
+<a class="btn primary" href="https://wa.me/918939104265?text=Hello%20Sandhya,%20I%20want%20a%20custom%20digital%20marketing%20plan." target="_blank"><i class="fa-solid fa-phone"></i> Request Free Consultation</a>
+
+<a class="btn secondary" href="https://wa.me/918939104265?text=Hi,%20please%20send%20your%20marketing%20services%20details." target="_blank"><i class="fa-solid fa-info-circle"></i> Know More</a>
+</div>
+
+<img src="https://images.unsplash.com/photo-1556155092-490a1ba16284" alt="Marketing Strategy" style="width:100%;border-radius:18px">
+</header>
+
+<section id="about">
+<h2>About Digital by Sandhya</h2>
+<p><em>Sandhya is a certified professional specializing in data-driven strategies that deliver measurable results. She helps businesses of all sizes establish a strong online presence, from startups to established brands.</em></p>
+</section>
+
+<section id="services">
+<h2>Our Core Services</h2>
+<div class="services">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=300&h=250&fit=crop" alt="Brand Identity" style="width:100%;height:250px;object-fit:cover;border-radius:10px;margin-bottom:15px">
+<i class="fa-solid fa-crown"></i>
+<h3>Brand Identity Enhancement</h3>
+<p>Position your brand for authority, clarity, and audience trust.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=300&h=250&fit=crop" alt="Social Media Management" style="width:100%;height:250px;object-fit:cover;border-radius:10px;margin-bottom:15px">
+<i class="fa-solid fa-hashtag"></i>
+<h3>Social Media Management</h3>
+<p>Consistent posting, engagement growth, and optimization.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=300&h=250&fit=crop" alt="Google Ads" style="width:100%;height:250px;object-fit:cover;border-radius:10px;margin-bottom:15px">
+<i class="fa-brands fa-google"></i>
+<h3>Strategic Google Ads</h3>
+<p>Search-focused campaigns with measurable ROI.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1633265486064-086b219458ec?w=300&h=250&fit=crop" alt="Meta Ads" style="width:100%;height:250px;object-fit:cover;border-radius:10px;margin-bottom:15px">
+<i class="fa-brands fa-meta"></i>
+<h3>High-Performance Meta Ads</h3>
+<p>Targeted Facebook & Instagram ads for conversions.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=300&h=250&fit=crop" alt="Content & Reels" style="width:100%;height:250px;object-fit:cover;border-radius:10px;margin-bottom:15px">
+<i class="fa-solid fa-video"></i>
+<h3>Premium Content & Reels</h3>
+<p>Creative video content designed for reach and sales.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1562577309-2592ab84b1bc?w=300&h=250&fit=crop" alt="SEO Optimization" style="width:100%;height:250px;object-fit:cover;border-radius:10px;margin-bottom:15px">
+<i class="fa-solid fa-search"></i>
+<h3>SEO Optimization</h3>
+<p>Improve search rankings and organic traffic with expert SEO techniques.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1557200134-90327093672?w=300&h=250&fit=crop" alt="Email Marketing" style="width:100%;height:250px;object-fit:cover;border-radius:10px;margin-bottom:15px">
+<i class="fa-solid fa-envelope"></i>
+<h3>Email Marketing</h3>
+<p>Build customer relationships with targeted email campaigns and automation.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Why Choose Us?</h2>
+<p class="why">✨ Growth that feels effortless. Your business stays focused — we handle your digital presence with strategic planning, consistent execution, and measurable optimization across channels.</p>
+</section>
+
+<section id="testimonials">
+<h2>Client Testimonials</h2>
+<div class="testimonials">
+<div class="testimonial">
+<p>"Sandhya's digital marketing strategies increased our online sales by 50% in just 2 months. Highly recommend!"</p>
+<p>- RAVI, CEO of TechStart</p>
+</div>
+<div class="testimonial">
+<p>"Professional, results-driven, and always on time. Our brand visibility has never been better."</p>
+<p>- PRAVEEN, Marketing Manager</p>
+</div>
+<div class="testimonial">
+<p>"From social media to ads, Sandhya handles everything seamlessly. Our ROI speaks for itself."</p>
+<p>- VIGNESH, Entrepreneur</p>
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2>Work Showcase (Demo)</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Demo 1">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Demo 2">
+<img src="https://images.unsplash.com/photo-1553877522-43269d4ea984" alt="Demo 3">
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact">
+<p><i class="fa-solid fa-phone"></i> 8939104265</p>
+<p><i class="fa-solid fa-envelope"></i> sandhya.dmstrategies@gmail.com</p>
+</div>
+</section>
+
+</div>
+
+<footer>© 2025 Digital by Sandhya · All Rights Reserved</footer>
+
+<a class="whatsapp" href="https://wa.me/918939104265?text=Hello%20Sandhya,%20I%20need%20digital%20marketing%20support." target="_blank">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
